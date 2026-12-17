@@ -1,4 +1,4 @@
-207 whl/simple
+209 whl/simple
 91 whl/cpu-cxx11-abi/simple
 119 whl/cpu/simple
 136 whl/cpu_pypi_pkg/simple
@@ -21,6 +21,7 @@
 124 whl/cu130/simple
 114 whl/cu132/simple
 93 whl/cu134/simple
+84 whl/cu135/simple
 109 whl/cu75/simple
 110 whl/cu80/simple
 109 whl/cu90/simple
@@ -29,6 +30,7 @@
 352 whl/nightly/simple
 113 whl/rocm10.0/simple
 111 whl/rocm10.1/simple
+111 whl/rocm10.2/simple
 109 whl/rocm3.10/simple
 109 whl/rocm3.7/simple
 109 whl/rocm3.8/simple
@@ -56,4 +58,4 @@
 106 whl/rocm7.1/simple
 114 whl/rocm7.14/simple
 106 whl/rocm7.2/simple
-117 whl/xpu/simple
+118 whl/xpu/simple
